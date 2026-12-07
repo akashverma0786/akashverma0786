@@ -114,16 +114,16 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#39498](https://github.com/open-metadata/OpenMetadata/pull/39498#issuecomment-7404294970) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-2. 💪 Opened PR [#39701](https://github.com/open-metadata/OpenMetadata/pull/39701) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-3. 🔒 Closed issue [#38477](https://github.com/open-metadata/OpenMetadata/issues/38477) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-4. ℹ️ Labeled PR [#38616](https://github.com/open-metadata/OpenMetadata/pull/38616) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-5. 🗣 Commented on [#38810](https://github.com/open-metadata/OpenMetadata/pull/38810#issuecomment-7211573323) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-6. ❌ Closed PR [#38180](https://github.com/open-metadata/OpenMetadata/pull/38180) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-7. ❌ Closed PR [#32172](https://github.com/open-metadata/OpenMetadata/pull/32172) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-8. ❌ Closed PR [#37112](https://github.com/open-metadata/OpenMetadata/pull/37112) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-9. 🔒 Closed issue [#19321](https://github.com/open-metadata/OpenMetadata/issues/19321) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-10. 🔒 Closed issue [#19481](https://github.com/open-metadata/OpenMetadata/issues/19481) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+1. 🔒 Closed issue [#38325](https://github.com/open-metadata/OpenMetadata/issues/38325) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+2. 🗣 Commented on [#39498](https://github.com/open-metadata/OpenMetadata/pull/39498#issuecomment-7404294970) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+3. 💪 Opened PR [#39701](https://github.com/open-metadata/OpenMetadata/pull/39701) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+4. 🔒 Closed issue [#38477](https://github.com/open-metadata/OpenMetadata/issues/38477) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+5. ℹ️ Labeled PR [#38616](https://github.com/open-metadata/OpenMetadata/pull/38616) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+6. 🗣 Commented on [#38810](https://github.com/open-metadata/OpenMetadata/pull/38810#issuecomment-7211573323) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+7. ❌ Closed PR [#38180](https://github.com/open-metadata/OpenMetadata/pull/38180) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+8. ❌ Closed PR [#32172](https://github.com/open-metadata/OpenMetadata/pull/32172) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+9. ❌ Closed PR [#37112](https://github.com/open-metadata/OpenMetadata/pull/37112) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+10. 🔒 Closed issue [#19321](https://github.com/open-metadata/OpenMetadata/issues/19321) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
 <!--END_SECTION:activity-->
 
 ---
