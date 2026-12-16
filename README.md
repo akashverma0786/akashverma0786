@@ -114,15 +114,15 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#35625](https://github.com/open-metadata/OpenMetadata/issues/35625) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-2. 🎉 Merged PR [#40527](https://github.com/open-metadata/OpenMetadata/pull/40527) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-3. ℹ️ Labeled PR [#40527](https://github.com/open-metadata/OpenMetadata/pull/40527) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-4. 💪 Opened PR [#40527](https://github.com/open-metadata/OpenMetadata/pull/40527) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-5. 🎉 Merged PR [#40433](https://github.com/open-metadata/OpenMetadata/pull/40433) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-6. 🎉 Merged PR [#40522](https://github.com/open-metadata/OpenMetadata/pull/40522) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-7. ℹ️ Labeled PR [#40522](https://github.com/open-metadata/OpenMetadata/pull/40522) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-8. 💪 Opened PR [#40522](https://github.com/open-metadata/OpenMetadata/pull/40522) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-9. ℹ️ Labeled PR [#40433](https://github.com/open-metadata/OpenMetadata/pull/40433) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+1. 💪 Opened PR [#40771](https://github.com/open-metadata/OpenMetadata/pull/40771) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+2. 🔒 Closed issue [#35625](https://github.com/open-metadata/OpenMetadata/issues/35625) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+3. 🎉 Merged PR [#40527](https://github.com/open-metadata/OpenMetadata/pull/40527) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+4. ℹ️ Labeled PR [#40527](https://github.com/open-metadata/OpenMetadata/pull/40527) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+5. 💪 Opened PR [#40527](https://github.com/open-metadata/OpenMetadata/pull/40527) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+6. 🎉 Merged PR [#40433](https://github.com/open-metadata/OpenMetadata/pull/40433) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+7. 🎉 Merged PR [#40522](https://github.com/open-metadata/OpenMetadata/pull/40522) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+8. ℹ️ Labeled PR [#40522](https://github.com/open-metadata/OpenMetadata/pull/40522) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+9. 💪 Opened PR [#40522](https://github.com/open-metadata/OpenMetadata/pull/40522) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
 10. ℹ️ Labeled PR [#40433](https://github.com/open-metadata/OpenMetadata/pull/40433) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
 <!--END_SECTION:activity-->
 
